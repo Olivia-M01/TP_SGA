@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "libelle": "Option IA - L3",
+    "promotion": "3",
+    "effectif": 35
+  },
+  {
+    "id": 2,
+    "libelle": "Option Reseaux - L3",
+    "promotion": "3",
+    "effectif": 32
+  },
+  {
+    "id": 3,
+    "libelle": "Option Securite - L4",
+    "promotion": "4",
+    "effectif": 25
+  },
+  {
+    "id": 4,
+    "libelle": "Option Data - L4",
+    "promotion": "4",
+    "effectif": 28
+  }
+]

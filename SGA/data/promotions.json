@@ -1,0 +1,22 @@
+[
+    {
+        "id": 1,
+        "libelle": "L1",
+        "effectif": 800
+    },
+    {
+        "id": 2,
+        "libelle": "L2",
+        "effectif": 400
+    },
+    {
+        "id": 3,
+        "libelle": "L3",
+        "effectif": 70
+    },
+    {
+        "id": 4,
+        "libelle": "L4",
+        "effectif": 55
+    }
+]

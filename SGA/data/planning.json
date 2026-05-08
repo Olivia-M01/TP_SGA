@@ -1,0 +1,18 @@
+[
+    {
+        "jour": "Jeudi",
+        "debut": "10:00",
+        "fin": "15:00",
+        "salle": "6",
+        "cours": "Intelligence artificielle",
+        "groupe": "PROMO:2"
+    },
+    {
+        "jour": "Mardi",
+        "debut": "13:00",
+        "fin": "17:00",
+        "salle": "5",
+        "cours": "Securite informatique",
+        "groupe": "OPTION:3"
+    }
+]

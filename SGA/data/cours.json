@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "intitule": "Algorithmique",
+    "volume_horaire": 4,
+    "type": "tronc commun",
+    "promotion": "1"
+  },
+  {
+    "id": 2,
+    "intitule": "Base de donnees",
+    "volume_horaire": 4,
+    "type": "tronc commun",
+    "promotion": "2"
+  },
+  {
+    "id": 3,
+    "intitule": "Reseaux",
+    "volume_horaire": 2,
+    "type": "tronc commun",
+    "promotion": "3"
+  },
+  {
+    "id": 4,
+    "intitule": "Genie logiciel",
+    "volume_horaire": 4,
+    "type": "tronc commun",
+    "promotion": "4"
+  },
+  {
+    "id": 5,
+    "intitule": "Intelligence artificielle",
+    "volume_horaire": 2,
+    "type": "option",
+    "promotion": "3"
+  },
+  {
+    "id": 6,
+    "intitule": "Securite informatique",
+    "volume_horaire": 2,
+    "type": "option",
+    "promotion": "4"
+  }
+]
